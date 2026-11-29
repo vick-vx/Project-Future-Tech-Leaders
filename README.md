@@ -13,7 +13,6 @@ O projeto integra dados abertos de satélite para quantificar a relação entre 
 O projeto contribui com o **ODS 11 (Cidades e Comunidades Sustentáveis)**, apoiando a identificação de áreas quentes e lacunas de infraestrutura verde. Oferece um fluxo de trabalho de baixo custo com dados abertos de satélite, que pode ser adaptado a outras cidades, desde que o modelo seja novamente avaliado.
 
 ## 3. Literatura
-- Sobczyk, O., & Grzelak, M. (2026). Detection of Surface Urban Heat Islands in Warsaw. *Sustainability*. **[CONFERIR título completo, volume, número e conteúdo]**
 - Chanpichaigosol, N., Chaichana, C., & Rinchumphu, D. (2025). Urban heat island classification through alternative normalized difference vegetation index. *Global Journal of Environmental Science and Management*, 11(1), 57–76. https://doi.org/10.22034/gjesm.2025.01.04. Aborda a relação não linear entre NDVI e temperatura da superfície em Chiang Mai (Tailândia), utilizando Random Forest.
 
 ## 4. Dados
