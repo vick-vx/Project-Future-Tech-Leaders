@@ -19,7 +19,7 @@ O projeto contribui com o **ODS 11 (Cidades e Comunidades Sustentáveis)**, apoi
 - **Fontes (via Google Earth Engine):** Sentinel-2 para NDVI e NDBI; banda térmica do Landsat 8/9 para LST (resolução nativa de 100 m).
 - **Formato:** raster (GeoTIFF) e tabela (CSV).
 - **Pré-processamento:** recorte pelo limite municipal; filtragem e máscara de nuvens; remoção de água; composição por mediana; cálculo de NDVI, NDBI e LST; alinhamento em uma grade de 30 m.
-- **Períodos (novembro a março):** 2017/18 a 2019/20 e 2023/24 a 2025/26, sem o dia 31/03 no fim de cada período.
+- **Períodos (novembro a março):** verões (novembro a março) de 2017/18 a 2019/20, com busca até 30/03/2020, e de 2023/24 a 2025/26, com busca até 30/03/2026.
 
 ## 5. Metodologia
 Machine Learning com Random Forest Regressor (scikit-learn), escolhido por permitir modelar relações não lineares sem suposições rígidas sobre a distribuição dos dados e por permitir analisar a importância das variáveis. Como o modelo pode apresentar sobreajuste, foi avaliado com validação por blocos espaciais.
